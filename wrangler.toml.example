@@ -1,0 +1,21 @@
+name = "bot-epja-replica"
+main = "src/worker.mjs"
+compatibility_date = "2026-12-29"
+
+[vars]
+BOT_ENABLED = "NO"
+META_FREE_CONFIRMED = "NO"
+MONTHLY_LIMIT = "700"
+INBOX_ENABLED = "NO"
+DOCUMENT_ID = "REEMPLAZAR"
+DOCUMENT_TAB_ID = "REEMPLAZAR"
+GRAPH_VERSION = "REEMPLAZAR"
+PHONE_NUMBER_ID = "REEMPLAZAR"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bot-epja-replica"
+database_id = "REEMPLAZAR"
+
+[triggers]
+crons = ["0 5 * * *"]

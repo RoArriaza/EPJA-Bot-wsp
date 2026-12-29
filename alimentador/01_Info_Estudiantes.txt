@@ -1,0 +1,51 @@
+Guion del asistente virtual EPJA — plantilla ficticia
+Antes de publicar, sustituye los ejemplos por información institucional verificada.
+
+Área: Configuración
+Campo: Bot activo
+Valor: SI
+Campo: Año académico
+Valor: 2027
+Campo: Bienvenida
+Valor: ¡Hola! Soy el asistente virtual de la jornada EPJA. ¿En qué puedo ayudarte?
+Campo: Información pendiente
+Valor: Esta información todavía no está confirmada.
+Campo: Consulta no reconocida
+Valor: No logré identificar tu consulta. Elige una opción del menú o reformula la pregunta.
+Campo: Atención humana
+Valor: El equipo podrá responder cuando esté disponible.
+Campo: Adjuntos
+Valor: No puedo interpretar fotos, audios ni archivos. Escribe tu consulta.
+
+Área: Matrículas EPJA
+Tema: Requisitos de ingreso y edades
+Estado: PENDIENTE
+Palabras clave: requisito; requisitos; edad; ingreso
+Respuesta: Escribir aquí
+
+Tema: Documentación / Estudiantes extranjeros / Sin RUT
+Estado: PENDIENTE
+Palabras clave: sin rut; ipe; extranjero
+Respuesta: Escribir aquí
+
+Tema: Horarios de clases
+Estado: PUBLICAR
+Palabras clave: horario; horarios; jornada
+Respuesta: Ejemplo de prueba: consulta el horario oficial del establecimiento.
+
+Área: Exámenes libres
+Tema: Requisitos de inscripción
+Estado: PUBLICAR
+Palabras clave: requisito; inscripción; exámenes libres
+Respuesta: Ejemplo de prueba: consulta las orientaciones oficiales antes de inscribirte.
+
+Tema: Fechas de inscripción
+Estado: OCULTO
+Palabras clave: fechas; cuándo; plazo
+Respuesta: Escribir aquí
+
+Área: Información general
+Tema: Dirección y ubicación
+Estado: PUBLICAR
+Palabras clave: dirección; ubicación; metro; cómo llegar
+Respuesta: Ejemplo de prueba: consulta la dirección en los canales oficiales.

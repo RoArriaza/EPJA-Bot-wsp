@@ -1,0 +1,24 @@
+Administración del bot
+No borrar las etiquetas. Editar solo el valor y mantener el nombre de esta pestaña.
+
+Área: Administración
+Campo: Opciones del menú principal
+Valor:
+Matrículas EPJA
+Exámenes libres
+Información general
+
+Campo: Atención humana disponible
+Valor: NO
+
+Campo: Nombre de volver atrás
+Valor: Volver atrás
+
+Campo: Nombre de menú principal
+Valor: Menú principal
+
+Campo: Nombre de atención humana
+Valor: Atención humana
+
+Área: Ayuda de edición
+8 vuelve al menú anterior; 0 vuelve al menú inicial; 9 solicita atención humana cuando está habilitada.
